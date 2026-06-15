@@ -88,6 +88,7 @@ If using cron, unload launchd first: `launchctl bootout gui/$(id -u)/com.pmm.k8s
 
 ## Team notes
 
+- **New teammates:** start with [TEAM.md](TEAM.md) for full onboarding, prompts, and troubleshooting.
 - Messaging guides are **confidential** — keep them local; never push to this repo.
 - Paths in scripts resolve from the repo root automatically — no per-user path edits required.
 - See `config/cursor-automation-prompt.md` for scheduled Cursor Automation setup.
