@@ -1,0 +1,8 @@
+# Example crontab entries for PMM K8s Security Market Intelligence
+# Install with: scripts/install-cron.sh
+#
+# Or paste manually (replace __REPO_ROOT__ with your clone path):
+#
+# SHELL=/bin/bash
+# TZ=America/Chicago
+# 0 12 * * 1,3,5 __REPO_ROOT__/scripts/cron-run-pmm-digest.sh

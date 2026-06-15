@@ -1,0 +1,9 @@
+.secrets/env
+!.secrets/env.example
+.venv/
+output/
+Messaging-Guides/*.pdf
+Messaging-Guides/*.docx
+__pycache__/
+*.pyc
+.DS_Store
